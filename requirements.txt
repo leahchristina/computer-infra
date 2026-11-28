@@ -1,0 +1,4 @@
+# Packages required to run the notebook
+matplotlib
+pandas
+yfinance
