@@ -20,3 +20,32 @@ Clone the repository:
 ```bash
 git clone https://github.com/leahchristina/computer-infra.git
 cd computer-infra
+
+Install the required packages:
+``` bash
+python -m pip install -r requirements.txt
+```
+
+## Running the Analysis
+
+Make the script executable
+```bash
+chmod +x stocks.py
+```
+
+Run it with:
+```bash
+./stocks.py
+```
+The script saves a timestamped CSV file in **data** and a timestamped PNG plot in **plots**.
+
+## Running the Notebook
+
+Open **problems.ipynb** in Jupyter Notebook or Visual Studio Code. Restart the kernal and run all cells from top to bottom. 
+
+## Automation
+
+The GitHub Actions workflow runs the stock analysis every Wednesday at 09:00 UTC. It can also be started manually from the Actions tab.
+
+## Author
+Leah Curran
